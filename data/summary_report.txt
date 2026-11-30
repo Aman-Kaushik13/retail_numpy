@@ -1,0 +1,12 @@
+Retail Sales & Inventory Report
+Total Orders: 60
+Total Units Sold: 283
+Total Net Revenue: INR 2,074,008.00
+Total Profit: INR 364,628.00
+Mean Order Value: INR 34,566.80
+Median Order Value: INR 22,816.00
+Order Value Std Dev: INR 33,647.29
+Remaining Stock Units: 89
+Inventory Cost Value: INR 737,920.00
+Inventory Retail Value: INR 966,600.00
+Low Stock Products Count: 4

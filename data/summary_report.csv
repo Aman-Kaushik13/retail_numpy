@@ -1,0 +1,12 @@
+Metric,Value
+Total Orders,60.0
+Total Units Sold,283.0
+Total Net Revenue (INR),2074008.0
+Total Profit (INR),364628.0
+Mean Order Value (INR),34566.8
+Median Order Value (INR),22816.0
+Order Value Std Dev (INR),33647.29
+Remaining Stock Units,89.0
+Inventory Cost Value (INR),737920.0
+Inventory Retail Value (INR),966600.0
+Low Stock Products Count,4.0

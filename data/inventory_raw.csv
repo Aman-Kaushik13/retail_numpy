@@ -1,0 +1,9 @@
+Product,Category,Unit_Price,Unit_Cost,Reorder_Level,Initial_Stock
+Laptop,Computers,55000,44000,5,20
+Desktop,Computers,42000,33000,5,16
+Mouse,Accessories,600,320,15,85
+Keyboard,Accessories,1500,900,15,70
+Headset,Accessories,2200,1300,12,55
+Monitor,Displays,12000,8800,6,30
+Webcam,Accessories,3200,1900,10,74
+Tablet,Computers,28000,21500,5,22
